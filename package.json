@@ -1,0 +1,9 @@
+{
+  "name": "ravia",
+  "private": true,
+  "type": "module",
+  "description": "Ravia — suivi nutritionnel (PWA) et ses fonctions Netlify",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}

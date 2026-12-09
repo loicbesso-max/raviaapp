@@ -1,0 +1,9 @@
+# Ravia — configuration Netlify
+# public/            = l'appli (index.html, sw.js, icônes…) servie telle quelle
+# netlify/functions/ = le serveur : IA sans clé pour les utilisateurs, signalements, nettoyage
+# La clé OpenRouter n'est JAMAIS ici : elle se met dans Netlify > Project configuration >
+# Environment variables, sous le nom OPENROUTER_API_KEY (portée « Functions »).
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
